@@ -1,0 +1,15 @@
+rho,replica,n_atoms,box_A,model,device,dtype,steps,seconds,ms_per_step
+3.0,0,343,13.162,medium-mpa-0,cuda,float32,9500,2046.0,215.4
+1.5,0,343,16.584,medium-mpa-0,cuda,float32,9500,392.4,41.3
+2.0,0,343,15.067,medium-mpa-0,cuda,float32,9500,48.2,5.1
+2.5,0,343,13.987,medium-mpa-0,cuda,float32,9500,452.2,47.6
+1.5,1,343,16.584,medium-mpa-0,cuda,float32,9500,1634.2,172.0
+1.5,2,343,16.584,medium-mpa-0,cuda,float32,9500,2255.1,237.4
+2.0,1,343,15.067,medium-mpa-0,cuda,float32,9500,141.5,14.9
+2.0,2,343,15.067,medium-mpa-0,cuda,float32,9500,2555.3,269.0
+2.5,1,343,13.987,medium-mpa-0,cuda,float32,9500,507.6,53.4
+2.5,2,343,13.987,medium-mpa-0,cuda,float32,9500,1005.0,105.8
+3.0,1,343,13.162,medium-mpa-0,cuda,float32,9500,2460.6,259.0
+3.0,2,343,13.162,medium-mpa-0,cuda,float32,9500,1130.2,119.0
+3.5,1,343,12.503,medium-mpa-0,cuda,float32,9500,764.4,80.5
+3.5,2,343,12.503,medium-mpa-0,cuda,float32,9500,1057.1,111.3

@@ -1,0 +1,4 @@
+mace-torch>=0.3.16
+ase>=3.29.0
+numpy
+matplotlib

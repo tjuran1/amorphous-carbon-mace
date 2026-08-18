@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+results/cells/
+results/last_*.xyz
+results/state_*.json
+results/hang_trace.log
+results/heartbeat.txt
+
+# virtual environments
+.venv/
+venv/
+env/
